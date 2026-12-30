@@ -1,0 +1,64 @@
+name: Auto Update Live Subscription
+
+on:
+  schedule:
+    - cron: '15 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Fetch and clean upstream live.txt
+        run: |
+          curl -fsSL --retry 3 --connect-timeout 20 \
+            "https://raw.githubusercontent.com/LIUJEI/ZBTV/main/live/live.txt" \
+            -o /tmp/upstream.txt
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+
+          src = Path('/tmp/upstream.txt').read_text(encoding='utf-8-sig')
+          flags = re.compile(r'[\U0001F1E6-\U0001F1FF]')
+          out = []
+          for line in src.splitlines():
+              s = line.strip()
+              if not s:
+                  continue
+              if s.endswith('#genre#'):
+                  name = flags.sub('', s[:-len(',#genre#')].strip()).strip()
+                  out.append(f'{name},#genre#')
+                  continue
+              if ',' not in s:
+                  continue
+              name, url = s.split(',', 1)
+              if not url.startswith(('http://', 'https://')):
+                  continue
+              if re.match(r'^\d{4}/\d{1,2}/\d{1,2}\s', name):
+                  continue
+              out.append(f'{name},{url}')
+
+          channels = sum(1 for x in out if not x.endswith('#genre#'))
+          if channels < 100:
+              raise SystemExit(f'Upstream content abnormal: only {channels} channels, aborting')
+          Path('live.txt').write_text('\n'.join(out) + '\n', encoding='utf-8', newline='\n')
+          print(f'Updated live.txt: {channels} channels')
+          PY
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet -- live.txt; then
+            git add live.txt
+            git commit -m "chore: auto update live.txt from LIUJEI/ZBTV"
+            git push
+          else
+            echo "No changes to commit"
+          fi
