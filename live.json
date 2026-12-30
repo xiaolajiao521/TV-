@@ -1,0 +1,20 @@
+{
+  "lives": [
+    {
+      "name": "TV-直播",
+      "url": "https://raw.githubusercontent.com/xiaolajiao521/TV-/main/live.txt",
+      "epg": "https://raw.githubusercontent.com/fanmingming/live/main/e.xml",
+      "logo": "",
+      "ua": "okhttp/3.15",
+      "playerType": 1
+    },
+    {
+      "name": "TV-直播(镜像)",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xiaolajiao521/TV-/main/live.txt",
+      "epg": "https://raw.githubusercontent.com/fanmingming/live/main/e.xml",
+      "logo": "",
+      "ua": "okhttp/3.15",
+      "playerType": 1
+    }
+  ]
+}
