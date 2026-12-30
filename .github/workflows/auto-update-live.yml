@@ -26,7 +26,7 @@ jobs:
 
           src = Path('/tmp/upstream.txt').read_text(encoding='utf-8-sig')
           flags = re.compile(r'[\U0001F1E6-\U0001F1FF]')
-          excluded_groups = {'传媒合集'}
+          excluded_groups = {'传媒合集', '魔盒直播'}
           out = []
           skip_group = False
           for line in src.splitlines():
