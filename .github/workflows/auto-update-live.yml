@@ -26,14 +26,20 @@ jobs:
 
           src = Path('/tmp/upstream.txt').read_text(encoding='utf-8-sig')
           flags = re.compile(r'[\U0001F1E6-\U0001F1FF]')
+          excluded_groups = {'传媒合集'}
           out = []
+          skip_group = False
           for line in src.splitlines():
               s = line.strip()
               if not s:
                   continue
               if s.endswith('#genre#'):
                   name = flags.sub('', s[:-len(',#genre#')].strip()).strip()
-                  out.append(f'{name},#genre#')
+                  skip_group = name in excluded_groups
+                  if not skip_group:
+                      out.append(f'{name},#genre#')
+                  continue
+              if skip_group:
                   continue
               if ',' not in s:
                   continue
