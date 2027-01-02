@@ -128,9 +128,17 @@ CCTV8电视剧,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCT
 惊奇小剧场,https://lunbo.ottiptv.cc/huya/30373013
 
 小品相声,#genre#
-郭德纲于谦相声,https://lunbo.ottiptv.cc/bilibili/1933931399
-这里是对口相声·郭德纲,https://lunbo.ottiptv.cc/bilibili/30199366
-对口相声·德云社,https://lunbo.ottiptv.cc/bilibili/1878514367
+郭德纲于谦·广州站2017,https://jimaoys90.com/public/playback/b9732135449d6d35148e4dc30a32949a/smart.m3u8
+郭德纲于谦·游轮2018,https://jimaoys90.com/public/playback/f7f566895afd61d8bd6312aa1f4abd0e/smart.m3u8
+郭德纲于谦·长沙站2018,https://jimaoys90.com/public/playback/3fec6369ba2e29b0f9018c3a6ba7f83e/smart.m3u8
+郭德纲于谦·上海站2020,https://jimaoys90.com/public/playback/031b7ff60a6629d8ad108e1f9c65ae5b/smart.m3u8
+郭德纲于谦·熊本站2017,https://jimaoys90.com/public/playback/456457687764c2186ec6b8f21ad5d0a4/smart.m3u8
+郭德纲于谦·红酒之夜北展站 夏季2018,https://jimaoys90.com/public/playback/b207667651799a4d30912169ac45a53d/smart.m3u8
+郭德纲于谦·北展站2019,https://jimaoys90.com/public/playback/37753b9ddb3176b82864bfc0a6a930a6/smart.m3u8
+郭德纲于谦·重庆站2017,https://jimaoys90.com/public/playback/99c8b79c411818fca851b00f1558abd2/smart.m3u8
+郭德纲于谦·银川站2019,https://jimaoys90.com/public/playback/4a9efd1da695cefc1cfa089a55ed802e/smart.m3u8
+郭德纲于谦·红酒之夜北展站 秋季2018,https://jimaoys90.com/public/playback/03cfa1e1f524784020fb8280acd6d098/smart.m3u8
+郭德纲于谦·上海站,https://jimaoys90.com/public/playback/295fc90625a7e73d21f2578357766e45/smart.m3u8
 巩汉林春晚小品合集,https://lunbo.ottiptv.cc/yy/1354889035
 贾玲春晚小品,https://lunbo.ottiptv.cc/yy/1382736720
 《东北小品》,https://lunbo.ottiptv.cc/yy/29600150
