@@ -165,6 +165,7 @@ def refresh_live(state, dry_run=False):
         print("WARN: only %d alive lines, keep previous live_mj.txt" % total, flush=True)
     elif not dry_run:
         OUT_LIVE.write_text("\n".join(out), encoding="utf-8", newline="\n")
+        (ROOT / "live.txt").write_text("\n".join(out), encoding="utf-8", newline="\n")
 
     # 香港独立清单
     hk_lines, in_hk = [], False
