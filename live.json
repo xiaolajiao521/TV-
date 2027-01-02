@@ -2,7 +2,7 @@
   "lives": [
     {
       "name": "TV-直播",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xiaolajiao521/TV-/main/live.txt",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xiaolajiao521/TV-/main/live_mj.txt",
       "epg": "https://zctv-admin-51261.app.workbuddy.host/epg_mj.xml?sharecode=BZEI7GBR5E",
       "logo": "",
       "ua": "okhttp/3.15",
@@ -18,7 +18,7 @@
     },
     {
       "name": "TV-直播(镜像)",
-      "url": "https://cdn.jsdelivr.net/gh/xiaolajiao521/TV-@main/live.txt",
+      "url": "https://cdn.jsdelivr.net/gh/xiaolajiao521/TV-@main/live_mj.txt",
       "epg": "https://zctv-admin-51261.app.workbuddy.host/epg_mj.xml?sharecode=BZEI7GBR5E",
       "logo": "",
       "ua": "okhttp/3.15",
