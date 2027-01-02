@@ -2,16 +2,32 @@
   "lives": [
     {
       "name": "TV-直播",
-      "url": "https://raw.githubusercontent.com/xiaolajiao521/TV-/main/live.txt",
-      "epg": "https://raw.githubusercontent.com/fanmingming/live/main/e.xml",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xiaolajiao521/TV-/main/live.txt",
+      "epg": "https://zctv-admin-51261.app.workbuddy.host/epg_mj.xml?sharecode=BZEI7GBR5E",
+      "logo": "",
+      "ua": "okhttp/3.15",
+      "playerType": 1
+    },
+    {
+      "name": "香港电视",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xiaolajiao521/TV-/main/live_hk.txt",
+      "epg": "https://zctv-admin-51261.app.workbuddy.host/epg_mj.xml?sharecode=BZEI7GBR5E",
       "logo": "",
       "ua": "okhttp/3.15",
       "playerType": 1
     },
     {
       "name": "TV-直播(镜像)",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xiaolajiao521/TV-/main/live.txt",
-      "epg": "https://raw.githubusercontent.com/fanmingming/live/main/e.xml",
+      "url": "https://cdn.jsdelivr.net/gh/xiaolajiao521/TV-@main/live.txt",
+      "epg": "https://zctv-admin-51261.app.workbuddy.host/epg_mj.xml?sharecode=BZEI7GBR5E",
+      "logo": "",
+      "ua": "okhttp/3.15",
+      "playerType": 1
+    },
+    {
+      "name": "香港电视(镜像)",
+      "url": "https://cdn.jsdelivr.net/gh/xiaolajiao521/TV-@main/live_hk.txt",
+      "epg": "https://zctv-admin-51261.app.workbuddy.host/epg_mj.xml?sharecode=BZEI7GBR5E",
       "logo": "",
       "ua": "okhttp/3.15",
       "playerType": 1
