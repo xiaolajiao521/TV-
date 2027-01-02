@@ -8,7 +8,30 @@
    "type": 1,
    "api": "https://api.juliang.live/api/provide/vod/",
    "categories": [
-    "4K电影"
+    "4K电影",
+    "科幻片",
+    "动作片",
+    "纪录片",
+    "演唱会"
+   ],
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 15
+  },
+  {
+   "key": "zc_4k_max",
+   "name": "🎬臻彩4K┃最大直连",
+   "type": 1,
+   "api": "https://api.zuidapi.com/api.php/provide/vod/",
+   "categories": [
+    "4K电影",
+    "科幻片",
+    "动作片",
+    "纪录片",
+    "演唱会",
+    "邵氏电影",
+    "Netflix电影"
    ],
    "searchable": 1,
    "quickSearch": 1,
@@ -679,6 +702,17 @@
    }
   },
   {
+   "key": "seed",
+   "name": "💡聚剧┃四盘(需登录)",
+   "type": 3,
+   "api": "csp_SeedhubGuard",
+   "ext": "5++kwLhNYm9UrO9wh7Dl7eKamTee4s/5",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "indexs": 0
+  },
+  {
    "key": "玩偶",
    "name": "👽玩偶哥哥┃4K弹幕(需登录)",
    "type": 3,
@@ -690,17 +724,6 @@
    "ext": {
     "Cloud-drive": "tvfan/Cloud-drive.txt"
    }
-  },
-  {
-   "key": "seed",
-   "name": "💡聚剧┃四盘(需登录)",
-   "type": 3,
-   "api": "csp_SeedhubGuard",
-   "ext": "5++kwLhNYm9UrO9wh7Dl7eKamTee4s/5",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "indexs": 0
   }
  ],
  "filter": [
