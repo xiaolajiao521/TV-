@@ -104,21 +104,51 @@ CCTV6电影,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6
 
 电视剧频道,#genre#
 CCTV8电视剧,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
-湖南电视剧,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02
 黄大妮-电视剧,https://lunbo.ottiptv.cc/yy/1354930904
+情满四合院-高分电视剧,https://lunbo.ottiptv.cc/yy/1382735541
+郝蕾演绎-情满四合院,https://lunbo.ottiptv.cc/yy/1382745089
+孙红雷经典电视剧-二炮手,https://lunbo.ottiptv.cc/yy/1354930964
+大明王朝,https://lunbo.ottiptv.cc/yy/1382736879
 流金岁月-经典港剧,https://lunbo.ottiptv.cc/yy/1382736891
 迷网-警匪悬疑港剧,https://lunbo.ottiptv.cc/yy/1354888747
-如果岁月可回头,https://lunbo.ottiptv.cc/yy/1382736883
 高分港剧合集,https://lunbo.ottiptv.cc/yy/1382735542
+非常保镖-经典港剧,https://lunbo.ottiptv.cc/yy/1382736903
+港剧-警犬巴打,https://lunbo.ottiptv.cc/yy/1354932397
+缺宅男女-精彩港剧,https://lunbo.ottiptv.cc/yy/1382745088
+当旺爸爸-港剧,https://lunbo.ottiptv.cc/yy/1354936208
+金玉满堂：精彩港剧,https://lunbo.ottiptv.cc/yy/1382736881
+国产家庭电视剧-如果岁月可回头,https://lunbo.ottiptv.cc/yy/1382736883
+古装剧,https://lunbo.ottiptv.cc/yy/1356158015
+经典抗战剧,https://lunbo.ottiptv.cc/yy/1354555195
+港剧迷狂热,https://lunbo.ottiptv.cc/huya/29465847
+港剧热爱者,https://lunbo.ottiptv.cc/huya/29465857
+电视剧扣人心弦,https://lunbo.ottiptv.cc/huya/29465855
+电视剧痴迷者,https://lunbo.ottiptv.cc/huya/29465856
+港剧推荐喵,https://lunbo.ottiptv.cc/huya/23902242
+港剧慢品汇,https://lunbo.ottiptv.cc/huya/23865142
+港剧课代表,https://lunbo.ottiptv.cc/huya/23863895
+港剧影视汇,https://lunbo.ottiptv.cc/huya/23903142
+电视迷痴迷港剧,https://lunbo.ottiptv.cc/huya/29465851
+港剧职场日记,https://lunbo.ottiptv.cc/huya/23903164
+电视剧好看,https://lunbo.ottiptv.cc/huya/29465860
+港剧伴你行,https://lunbo.ottiptv.cc/huya/23903183
+阿虎爱港剧,https://lunbo.ottiptv.cc/huya/23863833
+港剧一家人,https://lunbo.ottiptv.cc/huya/23903152
+港剧经典回味无穷,https://lunbo.ottiptv.cc/huya/29465861
+我是港剧迷,https://lunbo.ottiptv.cc/huya/23903085
+港剧连连看,https://lunbo.ottiptv.cc/huya/23863882
+堆堆看港剧,https://lunbo.ottiptv.cc/huya/23902225
+惊奇小剧场,https://lunbo.ottiptv.cc/huya/30373013
 
 小品相声,#genre#
+郭德纲于谦相声,https://lunbo.ottiptv.cc/bilibili/1933931399
+这里是对口相声·郭德纲,https://lunbo.ottiptv.cc/bilibili/30199366
+对口相声·德云社,https://lunbo.ottiptv.cc/bilibili/1878514367
 巩汉林春晚小品合集,https://lunbo.ottiptv.cc/yy/1354889035
-《东北小品》,https://lunbo.ottiptv.cc/yy/29600150
 贾玲春晚小品,https://lunbo.ottiptv.cc/yy/1382736720
+《东北小品》,https://lunbo.ottiptv.cc/yy/29600150
 东北小品王,https://lunbo.ottiptv.cc/yy/34313906
 本山快乐营-爆笑小品,https://lunbo.ottiptv.cc/yy/1354930948
-来听相声,https://lunbo.ottiptv.cc/bilibili/26145297
-对口相声合集,https://lunbo.ottiptv.cc/bilibili/1878514367
 
 香港电视,#genre#
 翡翠台,http://183.62.8.58:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0#http://r.jdshipin.com/n90gt#http://120.234.44.98:18180/TV00000000000000000032@HHZT
@@ -130,6 +160,14 @@ ViuTV,http://120.234.44.98:18180/TV00000000000000000037@HHZT#http://110.235.82.6
 凤凰卫视中文台,http://223.76.189.164:4022/udp/239.69.2.20:11274#http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv#http://playtv-live.ifeng.com/live/06OLEGEGM4G_audio.m3u8
 凤凰卫视资讯台,http://223.76.189.164:4022/udp/239.69.2.19:11268#http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv#http://playtv-live.ifeng.com/live/06OLEEWQKN4_audio.m3u8
 TVBS亚洲台,http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
+
+4K超清,#genre#
+东方卫视4K,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+苏州4K,https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8#https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8#https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
+翡翠台4K,http://r.jdshipin.com/n90gt
+CCTV4K,http://183.165.36.152:4022/rtp/238.1.78.137:6968
+4K60P SDR画质测试,https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/sdr4kvideo/playlist.m3u8
+4K60P HLG画质测试,https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/hlg4kvideo/playlist.m3u8
 
 音乐合集,#genre#
 🇹🇼抖音K歌,https://www.iesdouyin.com/aweme/v1/playwm/?video_id=v0d00fg10000cj9nctrc77u9f26arls0&ratio=720p&line=0
