@@ -3,6 +3,19 @@
  "notice": "臻彩影视温馨提示：季度12元·无广告高维护\n到期续费/售后请到「教程」扫码加客服微信\n点播卡顿：按返回键换线路；仍卡就换下一个源\n网盘源（需登录）排在最后：先在「我的云盘」登录，推荐夸克，详见首页「教程」",
  "sites": [
   {
+   "key": "zc_4k",
+   "name": "🎬臻彩4K┃直连",
+   "type": 1,
+   "api": "https://api.juliang.live/api/provide/vod/",
+   "categories": [
+    "4K电影"
+   ],
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 15
+  },
+  {
    "key": "zc_jl",
    "name": "📊巨量┃4K海量",
    "type": 1,
