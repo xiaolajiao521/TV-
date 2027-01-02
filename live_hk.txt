@@ -1,0 +1,10 @@
+香港电视,#genre#
+翡翠台,http://183.62.8.58:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0#http://r.jdshipin.com/n90gt
+明珠台,http://183.62.8.58:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0#http://120.234.44.98:18180/TV00000000000000000035@HHZT
+TVB Plus,https://cdn3.indevs.in/stream/tvb/tvbp/
+无线新闻台,http://120.234.44.98:18180/TV00000000000000000034@HHZT
+TVB星河,https://cdn3.indevs.in/stream/live/tvbxh/
+ViuTV,http://120.234.44.98:18180/TV00000000000000000037@HHZT#http://110.235.82.60:8001/bysid/99
+凤凰卫视中文台,http://223.76.189.164:4022/udp/239.69.2.20:11274#http://playtv-live.ifeng.com/live/06OLEGEGM4G_audio.m3u8
+凤凰卫视资讯台,http://223.76.189.164:4022/udp/239.69.2.19:11268#http://playtv-live.ifeng.com/live/06OLEEWQKN4_audio.m3u8
+TVBS亚洲台,http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
