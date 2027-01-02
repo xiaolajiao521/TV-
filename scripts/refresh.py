@@ -3,7 +3,7 @@
 臻彩影视 · 每 3 小时自动测活更新（纯 Python 标准库，无第三方依赖）
 
 - 直播：读取 channels/live_base.txt 频道池，对所有线路做连通性 + 首分片实测，
-  只保留真正能播且响应快的线路，按分组输出 live.txt；香港分组同步输出 live_hk.txt。
+  只保留真正能播且响应快的线路，按分组输出 live_mj.txt；香港分组同步输出 live_hk.txt。
 - 点播：读取 channels/vod_base.json 源配置，逐源校验接口、抽检分类与影片播放链路，
   连续失效的源/分类才剔除（避免偶发抖动误杀），输出 zctv.json。
 - 状态：status.json 记录更新时间、各分组存活数、连续失败计数。
@@ -22,7 +22,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 BASE_LIVE = ROOT / "channels" / "live_base.txt"
 BASE_VOD = ROOT / "channels" / "vod_base.json"
-OUT_LIVE = ROOT / "live.txt"
+OUT_LIVE = ROOT / "live_mj.txt"
 OUT_HK = ROOT / "live_hk.txt"
 OUT_VOD = ROOT / "zctv.json"
 STATE_FILE = ROOT / "status.json"
@@ -162,7 +162,7 @@ def refresh_live(state, dry_run=False):
     # 安全护栏：存活总数过低时保留上一版，避免网络异常清空清单
     total = sum(stats.values())
     if OUT_LIVE.exists() and total < 80:
-        print("WARN: only %d alive lines, keep previous live.txt" % total, flush=True)
+        print("WARN: only %d alive lines, keep previous live_mj.txt" % total, flush=True)
     elif not dry_run:
         OUT_LIVE.write_text("\n".join(out), encoding="utf-8", newline="\n")
 
